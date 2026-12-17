@@ -16,13 +16,6 @@ To describe the sales, customer, and delivery performance of delivered orders ac
 
 ---
 
-## Dashboard Preview
-
-![Sales Overview](images/sales_overview.png)
-![Customer & Payment](images/customer_payment.png)
-![Operational & Delivery](images/operational_delivery.png)
-
----
 
 ## Data Source & Dataset Scope
 
